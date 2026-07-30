@@ -671,7 +671,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 submitButton.innerHTML = originalButtonText;
 
                 // Show success message
-                alert('Email client opened! If it didn\'t open automatically, please email me directly at majestychibuikem@gmail.com');
+                alert('Email client opened! If it didn\'t open automatically, please email me directly at majestychibuikem@gmail.com Thanks!');
             }, 1000);
         });
     }
