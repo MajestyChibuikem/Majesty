@@ -254,16 +254,16 @@ document.addEventListener('DOMContentLoaded', function() {
             github: 'https://github.com/MajestyChibuikem/TokenLaunchpad'
         },
         'buytree': {
-            title: 'BuyTree E-commerce Platform',
-            image: 'img/buytree/homepage.png',
+            title: 'BuyTree - AI-Powered Campus Marketplace',
+            image: 'img/buytree/HomePage.png',
             images: [
-                { src: 'img/buytree/homepage.png', alt: 'BuyTree - Home Page', title: 'Home Page' },
-                { src: 'img/buytree/page1.png', alt: '', title: '' },
-                { src: 'img/buytree/page2.png', alt: '', title: '' },
-                { src: 'img/buytree/page3.png', alt: '', title: '' }
+                { src: 'img/buytree/HomePage.png', alt: 'BuyTree - Home Page', title: 'BuyTree - AI-Powered Campus Marketplace' },
+                { src: 'img/buytree/page1.png', alt: '', title: 'BuyTree - AI-Powered Campus Marketplace' },
+                { src: 'img/buytree/page2.png', alt: '', title: 'BuyTree - AI-Powered Campus Marketplace' },
+                { src: 'img/buytree/page3.png', alt: '', title: 'BuyTree - AI-Powered Campus Marketplace' }
             ],
-            description: 'Complete full-stack e-commerce platform enabling both consumer shopping and seller management capabilities. Features comprehensive product browsing with detailed specifications, secure checkout process with multiple payment options, order tracking system for customers, dedicated seller dashboard for inventory management, comprehensive analytics including revenue tracking, top products analysis, and recent orders monitoring. Built with Node.js backend, MongoDB database, and modern JavaScript frontend. Includes RESTful API architecture, secure authentication, and real-time data updates.',
-            tech: ['Node.js', 'JavaScript', 'MongoDB', 'Express', 'E-commerce', 'REST API', 'Payment Integration', 'Analytics Dashboard'],
+            description: 'A full-stack campus marketplace connecting student sellers with buyers at Nigerian universities, with six Claude AI integrations layered on top. Buyers get an order-aware support chatbot (Claude Haiku) that pulls their last five orders as context. Sellers get AI-written product descriptions and real-time auto-categorisation. Admins get background review-authenticity checks, automated dispute triage where Claude Sonnet reads the full order and returns a summary, likely fault, suggested resolution and confidence score, and a cron job that runs every six hours to flag likely off-platform transactions and email alerts.',
+            tech: ['React', 'Express', 'Node.js', 'PostgreSQL', 'Anthropic Claude API', 'Claude Haiku', 'Claude Sonnet', 'REST API'],
             github: 'https://github.com/MajestyChibuikem/buyTree'
         },
         'nft-marketplace': {
@@ -277,69 +277,69 @@ document.addEventListener('DOMContentLoaded', function() {
             github: 'https://github.com/MajestyChibuikem/nft-marketplace'
         },
         'gohub': {
-            title: 'GoHub Mobile App',
+            title: 'GOHUB Mobile App',
             image: 'img/gohub/Screenshot_1755545838.png',
             images: [
-                { src: 'img/gohub/Screenshot_1755545838.png', alt: 'GoHub Light Mode - Home Screen', title: 'Light Mode' },
-                { src: 'img/gohub/Screenshot_1756793501.png', alt: 'GoHub Dark Mode - Home Screen', title: 'Dark Mode' },
-                { src: 'img/gohub/IMG_6659.png', alt: 'GoHub App Screenshot', title: 'App View 1' },
-                { src: 'img/gohub/IMG_6660.png', alt: 'GoHub App Screenshot', title: 'App View 2' },
-                { src: 'img/gohub/IMG_6661.png', alt: 'GoHub App Screenshot', title: 'App View 3' },
-                { src: 'img/gohub/IMG_6662.png', alt: 'GoHub App Screenshot', title: 'App View 4' }
+                { src: 'img/gohub/Screenshot_1755545838.png', alt: 'GoHub Light Mode - Home Screen', title: 'GOHUB Mobile App' },
+                { src: 'img/gohub/Screenshot_1756793501.png', alt: 'GoHub Dark Mode - Home Screen', title: 'GOHUB Mobile App' },
+                { src: 'img/gohub/IMG_6659.png', alt: 'GoHub App Screenshot', title: 'GOHUB Mobile App' },
+                { src: 'img/gohub/IMG_6660.png', alt: 'GoHub App Screenshot', title: 'GOHUB Mobile App' },
+                { src: 'img/gohub/IMG_6661.png', alt: 'GoHub App Screenshot', title: 'GOHUB Mobile App' },
+                { src: 'img/gohub/IMG_6662.png', alt: 'GoHub App Screenshot', title: 'GOHUB Mobile App' }
             ],
-            description: 'Cross-platform mobile application built with React Native. Features real-time data synchronization and offline capabilities for enhanced user experience. Optimized for both iOS and Android platforms with native performance. The app provides a seamless mobile experience with intuitive navigation, responsive design, and both light and dark mode themes.',
-            tech: ['React Native', 'Expo', 'TypeScript', 'AsyncStorage', 'JavaScript', 'Mobile Development', 'Cross-platform', 'Real-time Sync', 'Theme Support'],
+            description: 'The campus mobile app Godfrey Okoye University uses for prayers, hymns and university resources, live in production. Built with React Native for iOS and Android, with offline support so content works without a connection, and light and dark themes.',
+            tech: ['React Native', 'Expo', 'TypeScript', 'AsyncStorage', 'Cross-platform'],
             github: 'https://github.com/MajestyChibuikem/Gohub'
         },
-        'luxury-villa': {
-            title: 'Luxury Villa Nigeria',
+        'normal-human': {
+            title: 'Normal Human - AI Email Client',
             image: 'img/normal-human/landing.png',
             images: [
-                { src: 'img/normal-human/landing.png', alt: 'Landing', title: 'Landing' },
-                { src: 'img/normal-human/landing2.png', alt: 'Landing 2', title: 'Landing 2' },
-                { src: 'img/normal-human/askAI.png', alt: 'Ask AI', title: 'Ask AI' },
-                { src: 'img/normal-human/compose.png', alt: 'Compose', title: 'Compose' },
-                { src: 'img/normal-human/inbox.png', alt: 'Inbox', title: 'Inbox' }
+                { src: 'img/normal-human/landing.png', alt: 'Landing', title: 'Normal Human - AI Email Client' },
+                { src: 'img/normal-human/landing2.png', alt: 'Landing 2', title: 'Normal Human - AI Email Client' },
+                { src: 'img/normal-human/askAI.png', alt: 'Ask AI', title: 'Normal Human - AI Email Client' },
+                { src: 'img/normal-human/compose.png', alt: 'Compose', title: 'Normal Human - AI Email Client' },
+                { src: 'img/normal-human/inbox.png', alt: 'Inbox', title: 'Normal Human - AI Email Client' }
             ],
-            description: 'Premium hospitality marketing website for a high-end short-stay residence in Lagos, Nigeria. The site features a sophisticated, minimalist design with professional photography, trust signals, and clear call-to-action elements. Includes property showcase, amenities listing, guest reviews, and integrated booking system. Built with responsive design principles to ensure optimal viewing across all devices.',
-            tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'UI/UX Design', 'SEO Optimization'],
-            github: 'https://github.com/MajestyChibuikem/airbnb'
+            description: 'A production-ready SaaS email client that connects to Gmail through the Nylas API with a full OAuth flow and incremental delta-sync for large mailboxes. Every email is embedded at sync time into an Orama index, so users can ask GPT-4 questions about their whole inbox history with no cold start. An inline compose copilot streams ghost-text suggestions you accept with Tab, and hybrid search combines BM25 full-text with OpenAI embedding similarity. Stripe subscriptions power a free tier (50 AI interactions a day) and an unlimited premium tier, across 15+ tRPC endpoints and a resizable three-panel UI.',
+            tech: ['Next.js 14', 'TypeScript', 'OpenAI GPT-4', 'Nylas', 'Orama', 'tRPC', 'Stripe', 'Clerk', 'RAG'],
+            github: 'https://github.com/MajestyChibuikem/normal-human'
         },
         'ats': {
-            title: 'Smart Student Analytics System (SSAS)',
+            title: 'AI Student Analytics Platform (SSAS)',
             image: 'img/ats/Dashboard.png',
             images: [
-                { src: 'img/ats/Dashboard.png', alt: 'Dashboard Overview - Real-time Analytics', title: 'Dashboard Overview' },
-                { src: 'img/ats/Students.png', alt: 'Students Management Interface', title: 'Student Management' },
-                { src: 'img/ats/Teachers.png', alt: 'Teachers Dashboard', title: 'Teacher Dashboard' }
+                { src: 'img/ats/Dashboard.png', alt: 'Dashboard Overview - Real-time Analytics', title: 'AI Student Analytics Platform (SSAS)' },
+                { src: 'img/ats/Students.png', alt: 'Students Management Interface', title: 'AI Student Analytics Platform (SSAS)' },
+                { src: 'img/ats/Teachers.png', alt: 'Teachers Dashboard', title: 'AI Student Analytics Platform (SSAS)' }
             ],
-            description: 'Production-ready AI-powered educational analytics platform processing 20,000+ student records. Built with Django 5.1 and scikit-learn, featuring 4 ML models: Career Recommendation Engine (66.5ms), Peer Analysis System (91.8ms with 128x optimization), Anomaly Detection (17.0ms), and Performance Prediction (39.1ms). Includes 12 RESTful API endpoints with Knox authentication, custom rate limiting, multi-layer caching (75%+ hit rate), and supports 100+ concurrent users. Privacy-preserving analytics with GDPR compliance, differential privacy (ε=1.0), k-anonymity (k=10), and comprehensive audit trails. 100% test success rate with detailed API documentation and scaling guides for schools of all sizes.',
-            tech: ['Django 5.1', 'Python', 'PostgreSQL', 'scikit-learn', 'Redis', 'Django REST Framework', 'Machine Learning', 'Celery', 'Privacy Engineering', 'RESTful API'],
+            description: 'A machine-learning platform that predicts which students are at risk of falling behind with 87% accuracy, processing over 10,000 data points a day. Automated alerts notify educators when a student\'s metrics cross warning thresholds, flagging at-risk students about three weeks earlier than traditional methods. Role-based dashboards give teachers and students real-time charts, personalised recommendations and exportable reports, and the school saw a 23% improvement in student retention in the first semester.',
+            tech: ['Node.js', 'Express', 'Chart.js', 'scikit-learn', 'Machine Learning', 'Role-based Dashboards'],
             github: 'https://github.com/MajestyChibuikem/ATS'
         },
         'dio': {
-            title: 'Dio - Developer Collaboration Platform',
+            title: 'Dio - AI Developer Workspace',
             image: 'img/dio/dashboard.png',
             images: [
-                { src: 'img/dio/dashboard.png', alt: 'Dashboard', title: 'Dashboard' },
-                { src: 'img/dio/documentation.png', alt: 'Documentation', title: 'Documentation' },
-                { src: 'img/dio/meetingDetail.png', alt: 'Meeting Detail', title: 'Meeting Detail' },
-                { src: 'img/dio/meetings.png', alt: 'Meetings', title: 'Meetings' },
-                { src: 'img/dio/visualize.png', alt: 'Visualize', title: 'Visualize' },
-                { src: 'img/dio/QandA.png', alt: 'Q and A', title: 'Q and A' }
+                { src: 'img/dio/dashboard.png', alt: 'Dashboard', title: 'Dio - AI Developer Workspace' },
+                { src: 'img/dio/documentation.png', alt: 'Documentation', title: 'Dio - AI Developer Workspace' },
+                { src: 'img/dio/meetingDetail.png', alt: 'Meeting Detail', title: 'Dio - AI Developer Workspace' },
+                { src: 'img/dio/meetings.png', alt: 'Meetings', title: 'Dio - AI Developer Workspace' },
+                { src: 'img/dio/visualize.png', alt: 'Visualize', title: 'Dio - AI Developer Workspace' },
+                { src: 'img/dio/QandA.png', alt: 'Q and A', title: 'Dio - AI Developer Workspace' }
             ],
-            description: 'AI-powered microservices platform designed to streamline developer collaboration and code understanding. Built with Next.js frontend and Python AI backend, containerized with Docker. Integrates Weaviate vector database for context-aware codebase search. Features automatic code documentation generation, intelligent search capabilities across entire codebases, AI-powered commit summaries from repository changes, real-time meeting transcription with key topic extraction, and contextual search through past discussions. The microservice architecture enables efficient development through containerized deployment, providing teams with unified documentation and codebase insights. Licensed under MIT with active development and comprehensive setup scripts for local, Docker, and Weaviate configurations.',
-            tech: ['Next.js', 'TypeScript', 'Python', 'Weaviate', 'Docker', 'Microservices', 'Vector Database', 'AI/ML', 'GitHub Integration'],
+            description: 'A developer collaboration platform that clones a GitHub repository, embeds every file with OpenAI embeddings and auto-generates structured documentation. Developers ask plain-English questions about the codebase and get answers from vector search in under two seconds. Meeting recordings are transcribed with AssemblyAI, with chapters, timestamps and natural-language Q&A over what was discussed, and Mermaid diagrams map the repository\'s module structure. New engineers reported understanding codebases about three times faster than with a README alone.',
+            tech: ['Next.js', 'TypeScript', 'FastAPI', 'Python', 'OpenAI', 'Weaviate', 'AssemblyAI', 'Docker'],
             github: 'https://github.com/MajestyChibuikem/dio'
         },
         'GoBoard-Technical-Showcase': {
-            title: 'GoBoard Technical Showcase',
+            title: 'GoBoard - Student Project Showcase',
             image: 'img/goboard/discover.png',
             images: [
-                { src: 'img/goboard/discover.png', alt: 'Discover Projects', title: 'Discover Projects' }
+                { src: 'img/goboard/discover.png', alt: 'Discover Projects', title: 'GoBoard - Student Project Showcase' }
             ],
-            description: 'A competitive project showcase platform for the Faculty of Computing & IT at Godfrey Okoye University. Designed to drive innovation, reward builders, and create a visible culture of student engineering excellence.',
-            tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
+            description: 'GoBoard is the project showcase, open-source collaboration network and gamified builder curriculum for the Faculty of Computing & IT at Godfrey Okoye University. Every project links to a verified public GitHub repository, students can open projects to pull requests from peers, and XP, streaks and ranks reward consistent building through automated GitHub-graded quests. Campus design campaigns, student ID verification badges and prize payouts recognise standout work, and Gemini AI analyses submitted projects. Built with React 19, TypeScript, Tailwind CSS v4 and Vite on Firebase (Firestore and Auth), with Firestore security rules and tests.',
+            tech: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Firebase', 'Firestore', 'Google Gemini', 'Vitest'],
             github: 'https://github.com/MajestyChibuikem/goboard'
         }
     };
