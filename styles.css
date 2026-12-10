@@ -563,6 +563,14 @@ section {
 }
 
 /* Experience Section */
+.timeline-group-title {
+  max-width: 800px;
+  margin: var(--space-16) auto var(--space-8);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  text-align: center;
+}
+
 .timeline {
   position: relative;
   max-width: 800px;
